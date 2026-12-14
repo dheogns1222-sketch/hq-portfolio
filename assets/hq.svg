@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" role="img" aria-labelledby="title desc" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<title id="title">재고 계산과 회신 확인</title><desc id="desc">입고된 물품 23개 중 6개가 출고되어 17개가 남았다. 답변 수신과 결과 저장을 각각 확인한다.</desc>
+<rect x="0" y="0" width="840" height="460" rx="24" fill="#101E2B"/><rect x="34" y="28" width="44" height="36" rx="8" fill="#71E0C2"/><text x="56" y="54" font-size="21" fill="#101E2B" font-weight="700" text-anchor="middle">01</text><text x="94" y="55" font-size="26" fill="#F2F7FB" font-weight="750" text-anchor="start">AI Company HQ</text><text x="804" y="53" font-size="20" fill="#B0C3D5" font-weight="600" text-anchor="end">가상 데이터 시연</text>
+<text x="34" y="128" font-size="38" fill="#F2F7FB" font-weight="700" text-anchor="start">출고 후 남은 재고는?</text>
+<text x="804" y="125" font-size="22" fill="#B0C3D5" font-weight="500" text-anchor="end">재고 확인</text>
+<rect x="34" y="156" width="772" height="174" rx="18" fill="#1B3042"/>
+<text x="61" y="205" font-size="26" fill="#E2F0FC" font-weight="600" text-anchor="start">기존 23개   −   출고 6개</text>
+<text x="778" y="231" font-size="64" fill="#71E0C2" font-weight="750" text-anchor="end">17개</text>
+<rect x="62" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="93" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="124" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="155" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="186" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="217" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="248" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="279" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="310" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="341" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="372" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="403" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="434" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="465" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="496" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="527" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="558" y="262" width="23" height="39" rx="5" fill="#71E0C2"/>
+<rect x="589" y="262" width="23" height="39" rx="5" fill="#496176"/>
+<path d="M595 282 h11" stroke="#D0DCE7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="620" y="262" width="23" height="39" rx="5" fill="#496176"/>
+<path d="M626 282 h11" stroke="#D0DCE7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="651" y="262" width="23" height="39" rx="5" fill="#496176"/>
+<path d="M657 282 h11" stroke="#D0DCE7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="682" y="262" width="23" height="39" rx="5" fill="#496176"/>
+<path d="M688 282 h11" stroke="#D0DCE7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="713" y="262" width="23" height="39" rx="5" fill="#496176"/>
+<path d="M719 282 h11" stroke="#D0DCE7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="744" y="262" width="23" height="39" rx="5" fill="#496176"/>
+<path d="M750 282 h11" stroke="#D0DCE7" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58 393 H770" stroke="#365169" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="36" y="364" width="198" height="56" rx="12" fill="#101E2B"/>
+<circle cx="56" cy="393" r="15" fill="#71E0C2"/>
+<path d="M49 393 l5 5 9 -10" stroke="#102030" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="84" y="402" font-size="25" fill="#EFF6FC" font-weight="650" text-anchor="start">접수</text>
+<rect x="308" y="364" width="198" height="56" rx="12" fill="#101E2B"/>
+<circle cx="328" cy="393" r="15" fill="#71E0C2"/>
+<path d="M321 393 l5 5 9 -10" stroke="#102030" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="356" y="402" font-size="25" fill="#EFF6FC" font-weight="650" text-anchor="start">회신 17개</text>
+<rect x="608" y="364" width="198" height="56" rx="12" fill="#101E2B"/>
+<circle cx="628" cy="393" r="15" fill="#71E0C2"/>
+<path d="M621 393 l5 5 9 -10" stroke="#102030" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="656" y="402" font-size="25" fill="#EFF6FC" font-weight="650" text-anchor="start">저장 확인</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" role="img" aria-labelledby="title desc" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<title id="title">폰에 저장한 메모 찾기</title><desc id="desc">재고를 검색하면 이 기기에 저장한 메모가 나온다. 삭제한 메모는 검색 결과에서 빠진다.</desc>
+<rect x="0" y="0" width="840" height="460" rx="24" fill="#F4F0FC"/><rect x="34" y="28" width="44" height="36" rx="8" fill="#6443AF"/><text x="56" y="54" font-size="21" fill="#F4F0FC" font-weight="700" text-anchor="middle">03</text><text x="94" y="55" font-size="26" fill="#292143" font-weight="750" text-anchor="start">M HQ   /   Android</text><text x="804" y="53" font-size="20" fill="#66577E" font-weight="600" text-anchor="end">가상 데이터 시연</text>
+<text x="34" y="141" font-size="34" fill="#2D2046" font-weight="750" text-anchor="start">폰에서 남긴 기록</text>
+<text x="34" y="197" font-size="26" fill="#292143" font-weight="500" text-anchor="start">‘재고’로 검색하면</text>
+<text x="34" y="236" font-size="26" fill="#292143" font-weight="500" text-anchor="start">어떤 메모가 보일까?</text>
+<path d="M36 273 H312" stroke="#D9CFEA" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="47" cy="318" r="9" fill="#6F4BB6"/>
+<text x="69" y="326" font-size="23" fill="#4E367D" font-weight="650" text-anchor="start">저장한 글만 표시</text>
+<path d="M40 368 h15" stroke="#796C91" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="69" y="376" font-size="23" fill="#635779" font-weight="600" text-anchor="start">삭제한 글은 제외</text>
+<rect x="362" y="87" width="444" height="345" rx="32" fill="#2E234A"/>
+<rect x="371" y="96" width="426" height="327" rx="24" fill="#FFFFFF"/>
+<text x="399" y="146" font-size="29" fill="#30244A" font-weight="750" text-anchor="start">기록함</text>
+<text x="774" y="145" font-size="21" fill="#6B539D" font-weight="600" text-anchor="end">이 기기</text>
+<rect x="398" y="168" width="372" height="57" rx="22" fill="#F0EBFA"/>
+<path d="M437 201 l9 9 M439 194 a10 10 0 1 0 -20 0 a10 10 0 1 0 20 0" stroke="#6748A2" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="463" y="205" font-size="24" fill="#463163" font-weight="600" text-anchor="start">재고</text>
+<rect x="399" y="253" width="370" height="140" rx="14" fill="#F8F5FF"/>
+<rect x="399" y="254" width="6" height="138" rx="3" fill="#7754BC"/>
+<text x="423" y="300" font-size="26" fill="#342051" font-weight="700" text-anchor="start">출고 테스트 메모</text>
+<text x="423" y="341" font-size="23" fill="#53456B" font-weight="500" text-anchor="start">재고 23개 중 6개 출고</text>
+<text x="423" y="374" font-size="23" fill="#53456B" font-weight="500" text-anchor="start">남은 수량 17개 확인하기</text>
+</svg>

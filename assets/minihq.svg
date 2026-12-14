@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="460" viewBox="0 0 840 460" role="img" aria-labelledby="title desc" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans KR, sans-serif">
+<title id="title">워크스페이스 점검</title><desc id="desc">가상 프로젝트의 파일을 복원하고 개발 도구의 설치 여부를 따로 확인한다.</desc>
+<rect x="0" y="0" width="840" height="460" rx="24" fill="#F3F4EE"/><rect x="34" y="28" width="44" height="36" rx="8" fill="#246750"/><text x="56" y="54" font-size="21" fill="#F3F4EE" font-weight="700" text-anchor="middle">02</text><text x="94" y="55" font-size="26" fill="#1D342B" font-weight="750" text-anchor="start">miniHQ</text><text x="804" y="53" font-size="20" fill="#496153" font-weight="600" text-anchor="end">가상 데이터 시연</text>
+<text x="34" y="125" font-size="37" fill="#1D342B" font-weight="740" text-anchor="start">새 PC에서 작업 이어가기</text>
+<path d="M235 286 H287 Q304 286 304 269 V201 Q304 184 321 184 H362 M304 286 H362 M304 286 V371 Q304 388 321 388 H362" stroke="#8AAE99" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="34" y="194" width="215" height="184" rx="22" fill="#184F3E"/>
+<path d="M108 271 v-39 h26 l9 10 h31 v45 h-66 z M109 253 h64" stroke="#C3F1CF" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="141" y="335" font-size="27" fill="#FFFFFF" font-weight="700" text-anchor="middle">재고 데모</text>
+<rect x="352" y="149" width="454" height="74" rx="14" fill="#E0EBE0"/>
+<circle cx="386" cy="186" r="15" fill="#246750"/>
+<path d="M379 186 l5 5 9 -10" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="195" font-size="25" fill="#16362B" font-weight="650" text-anchor="start">작업 폴더</text>
+<text x="780" y="195" font-size="23" fill="#246750" font-weight="700" text-anchor="end">연결됨</text>
+<rect x="352" y="251" width="454" height="74" rx="14" fill="#E0EBE0"/>
+<circle cx="386" cy="288" r="15" fill="#246750"/>
+<path d="M379 288 l5 5 9 -10" stroke="#FFFFFF" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="420" y="297" font-size="25" fill="#16362B" font-weight="650" text-anchor="start">파일 복원</text>
+<text x="780" y="297" font-size="23" fill="#246750" font-weight="700" text-anchor="end">비교 완료</text>
+<rect x="352" y="353" width="454" height="74" rx="14" fill="#FCE6BB"/>
+<circle cx="386" cy="390" r="15" fill="#975510"/>
+<text x="386" y="398" font-size="23" fill="#FFFFFF" font-weight="800" text-anchor="middle">!</text>
+<text x="420" y="399" font-size="25" fill="#16362B" font-weight="650" text-anchor="start">개발 도구</text>
+<text x="780" y="399" font-size="23" fill="#854611" font-weight="700" text-anchor="end">설치 필요</text>
+</svg>
